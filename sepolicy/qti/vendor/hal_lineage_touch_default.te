@@ -1,3 +1,6 @@
 rw_dir_file(hal_lineage_touch_default, sysfs_tsp)
 
 get_prop(hal_lineage_touch_default, vendor_display_prop)
+
+type hal_lineage_touch_service, hal_service_type, service_manager_type;
+hal_attribute_service(hal_lineage_touch, hal_lineage_touch_service)
